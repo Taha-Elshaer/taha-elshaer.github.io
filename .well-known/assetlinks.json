@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.taha_elshaer.twa",
+        "sha256_cert_fingerprints": ["0E:BC:E8:4F:14:A6:97:5B:56:38:BA:12:C2:37:B1:C2:26:C4:32:24:2B:F7:FF:CB:C3:05:1C:6E:B4:AB:51:4F"]
+      }
+    }]
